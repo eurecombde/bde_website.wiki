@@ -1,0 +1,2 @@
+The repository is configured to not allow anyone to directly push to master because all pushes result in a new deployment.
+Any pull requests opened towards master will deploy a preview which lets other members see the changes and give feedback.
